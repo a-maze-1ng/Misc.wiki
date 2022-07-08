@@ -1,7 +1,7 @@
 Welcome to the MISC wiki!
 # Software recommendation
-- no warranty for following links -
-I highly recommend to use https://www.heise.de/download/ for downloading software.
+* no warranty for the following links, please always check if the links are still valid!
+* I highly recommend to use https://www.heise.de/download/ for downloading software.
 
 |Program|Application|Link
 |---|---|---|
