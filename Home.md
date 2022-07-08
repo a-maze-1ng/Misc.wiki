@@ -1,5 +1,5 @@
-Welcome to the MISC wiki!
 # Software recommendation
+## Must have software
 * no warranty for the following links, please always check if the links are still valid!
 * I highly recommend to use https://www.heise.de/download/ for downloading software.
 
@@ -19,8 +19,14 @@ VeraCrypt|For encrypting sensitive data|https://www.veracrypt.fr/en/Home.html
 Zotero|Citation Programm|https://www.zotero.org/
 
 
-
-
+## Firefox plugins
+Firefox Plugins|Application|Link
+|---|---|---|
+ublock origin|AdBlock|https://addons.mozilla.org/de/firefox/addon/ublock-origin/
+HTTPS everywere|Enabling HTTPS encryption automatically on sites that are known to support it|https://addons.mozilla.org/de/firefox/addon/https-everywhere/
+Leech Block|Simple productivity tool designed to block those time-wasting sites|https://addons.mozilla.org/en-US/firefox/addon/leechblock-ng/
+Simple Translate|Quickly translate selected or typed text on web pages|https://addons.mozilla.org/en-US/firefox/addon/simple-translate/
+Zotero|
 
 
 # Github related stuff
