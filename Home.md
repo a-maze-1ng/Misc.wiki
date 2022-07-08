@@ -3,18 +3,21 @@ Welcome to the MISC wiki!
 * no warranty for the following links, please always check if the links are still valid!
 * I highly recommend to use https://www.heise.de/download/ for downloading software.
 
-|Program|Application|Link
+Program|Application|Link
 |---|---|---|
 Everything|Very fast search engine for NTFS partitions|https://www.voidtools.com/
 Greenshot|Screenshot software with a good editor|https://getgreenshot.org/
 XnView|Easy way to cut images|https://www.xnview.com/de/xnview/
 IrfanView|Best picture/image viewer|https://www.irfanview.com/
+Inkscape|Image Editor (I like version 1.0.2)|https://inkscape.org/release/1.0.2/platforms/
 Notepad++|Best text editor|https://notepad-plus-plus.org/downloads/
 Firefox|Browser|https://www.mozilla.org/de/firefox/new/
 Thunderbird|Email client|https://www.thunderbird.net/de/
 Cryptomator|Free encrypter for cloud storage|https://cryptomator.org/de/
 Google Drive|Cloud storage|https://www.google.com/intl/de/drive/download/
 VeraCrypt|For encrypting sensitive data|https://www.veracrypt.fr/en/Home.html
+Zotero|Citation Programm|https://www.zotero.org/
+
 
 
 
