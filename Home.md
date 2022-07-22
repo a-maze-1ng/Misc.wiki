@@ -20,7 +20,7 @@ Zotero|Citation Programm|https://www.zotero.org/
 
 
 ## Firefox plugins
-Firefox Plugins|Application|Link
+Plugin|Application|Link
 |---|---|---|
 ublock origin|AdBlock|https://addons.mozilla.org/de/firefox/addon/ublock-origin/
 HTTPS everywere|Enabling HTTPS encryption automatically on sites that are known to support it|https://addons.mozilla.org/de/firefox/addon/https-everywhere/
@@ -29,7 +29,7 @@ Simple Translate|Quickly translate selected or typed text on web pages|https://a
 Zotero|
 
 ## Thunderbird plugins
-Firefox Plugins|Application|Link
+Plugin|Application|Link
 |---|---|---|
 Quicktext| create templates that can be easily inserted into your own emails|https://addons.thunderbird.net/en-US/thunderbird/addon/quicktext/?src=search
 
