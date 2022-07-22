@@ -28,6 +28,10 @@ Leech Block|Simple productivity tool designed to block those time-wasting sites|
 Simple Translate|Quickly translate selected or typed text on web pages|https://addons.mozilla.org/en-US/firefox/addon/simple-translate/
 Zotero|
 
+## Thunderbird plugins
+Firefox Plugins|Application|Link
+|---|---|---|
+Quicktext| create templates that can be easily inserted into your own emails|https://addons.thunderbird.net/en-US/thunderbird/addon/quicktext/?src=search
 
 # Github related stuff
 ## How to insert table in github
