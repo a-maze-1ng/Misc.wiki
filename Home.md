@@ -32,6 +32,9 @@ Zotero|
 Plugin|Application|Link
 |---|---|---|
 Quicktext| create templates that can be easily inserted into your own emails|https://addons.thunderbird.net/en-US/thunderbird/addon/quicktext/?src=search
+BorderColors D| Shows a colorful border around the "New Message" window, so you can tell different identities apart|https://addons.thunderbird.net/en-US/thunderbird/addon/bordercolors-d
+Identity Chooser|Identity Chooser helps you to always use the correct identity when composing a new email|https://addons.thunderbird.net/en-US/thunderbird/addon/identity-chooser
+Manually sort folders|allows you to manually sort (order) your folders|https://addons.thunderbird.net/de/thunderbird/addon/manually-sort-folders
 
 # Github related stuff
 ## How to insert table in github
