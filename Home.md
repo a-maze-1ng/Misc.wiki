@@ -48,7 +48,7 @@ Später Senden|send to a specific date/time|https://addons.thunderbird.net/de/th
 1) start ```diskpart.exe``` via command line, you may want to exit GoogleDrive first!
 2) ```list disk```
 3) ```select disk <N>```
-4) ```lis par```
+4) ```lis par``` --> sanity check if the space of the USB-stick is valid
 5) ```clean``` --> will delete all content of your selected disc - BE CAREFUL !
 6) ```create partition primary```
 7) ```format fs=FAT32 LABEL=”Win10-EDU” QUICK OVERRIDE```
