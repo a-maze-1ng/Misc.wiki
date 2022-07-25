@@ -42,4 +42,15 @@ Später Senden|send to a specific date/time|https://addons.thunderbird.net/de/th
 ## How to insert table in github
 1. Open Excel and create your table
 2. Copy the Excel table to Notepad++
-3. Replace all tabs with |
+3. Replace all tabs with |  
+
+# Bootable USB Stick
+1) enter ```diskpart.exe``` vie command line (Win + R)
+2) ```list disk```
+3) ```select disk <N>```
+4) ```lis par```
+5) ```clean``` --> will delete all content of your selected disc - BE CAREFUL !
+6) ```create partition primary```
+7) ```format fs=FAT32 LABEL=”Win10-EDU” QUICK OVERRIDE```
+8) ```active```
+9) ```exit```
