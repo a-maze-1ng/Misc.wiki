@@ -45,13 +45,14 @@ Später Senden|send to a specific date/time|https://addons.thunderbird.net/de/th
 3. Replace all tabs with |  
 
 # Bootable USB Stick
-1) start ```diskpart.exe``` via command line, you may want to exit GoogleDrive first!
-2) ```list disk```
-3) ```select disk <N>```
-4) ```lis par``` --> sanity check if the space of the USB-stick is valid
-5) ```sel par <N>``` --> select partition, default should be 1
-6) ```clean``` --> will delete all content of your selected disc - BE CAREFUL !
-7) ```create partition primary```
-8) ```format fs=FAT32 LABEL=”Win10-EDU” QUICK OVERRIDE```
-9) ```active```
-10) ```exit```
+1. start ```diskpart.exe``` via command line, you may want to exit GoogleDrive first!
+2. ```list disk```
+3. ```select disk <N>```
+4. ```lis par``` --> sanity check if the space of the USB-stick is valid
+5. ```sel par <N>``` --> select partition, default should be 1
+6. ```clean``` --> will delete all content of your selected disc - BE CAREFUL !
+7. ```create partition primary```
+8. ```format fs=FAT32 LABEL=”Win10-EDU” QUICK OVERRIDE```
+9. ```active```
+10. ```exit```
+11. extract the content of the .iso file with e.g. with 7zip 
