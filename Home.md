@@ -16,7 +16,7 @@ Thunderbird|Email client|https://www.thunderbird.net/de/
 Cryptomator|Free encrypter for cloud storage|https://cryptomator.org/de/
 Google Drive|Cloud storage|https://www.google.com/intl/de/drive/download/
 VeraCrypt|For encrypting sensitive data|https://www.veracrypt.fr/en/Home.html
-Zotero|Citation Programm|https://www.zotero.org/
+Zotero|collect, organize, annotate, cite, and share research|https://www.zotero.org/
 
 
 ## Firefox plugins
