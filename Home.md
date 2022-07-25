@@ -49,8 +49,9 @@ Später Senden|send to a specific date/time|https://addons.thunderbird.net/de/th
 2) ```list disk```
 3) ```select disk <N>```
 4) ```lis par``` --> sanity check if the space of the USB-stick is valid
-5) ```clean``` --> will delete all content of your selected disc - BE CAREFUL !
-6) ```create partition primary```
-7) ```format fs=FAT32 LABEL=”Win10-EDU” QUICK OVERRIDE```
-8) ```active```
-9) ```exit```
+5) ```sel par <N>``` --> select partition, default should be 1
+6) ```clean``` --> will delete all content of your selected disc - BE CAREFUL !
+7) ```create partition primary```
+8) ```format fs=FAT32 LABEL=”Win10-EDU” QUICK OVERRIDE```
+9) ```active```
+10) ```exit```
