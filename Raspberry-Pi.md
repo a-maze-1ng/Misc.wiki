@@ -35,4 +35,4 @@ network={
 * ```sudo passwd```
 
 ## Update the all installed packages
-* ```sudo apt-get update && sudo apt-get upgrade -y && sudo apt autoremove -y && clear´´´
+* ```sudo apt-get update && sudo apt-get upgrade -y && sudo apt autoremove -y && clear```
