@@ -7,8 +7,7 @@
 # Standard Setup
 ## Wifi connection
 * create ```wpa_supplicant.conf``` in ```/boot```
-* ```nano /boot/wpa_supplicant.conf```
-* add:
+* use any text editor and edit the ```wpa_supplicant.conf``` file and add:
 ```
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
