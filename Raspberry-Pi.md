@@ -35,3 +35,6 @@ network={
 
 ## Update the all installed packages
 * ```sudo apt-get update && sudo apt-get upgrade -y && sudo apt autoremove -y && clear```
+
+# Pihole
+# OpenVPN
