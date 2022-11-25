@@ -17,7 +17,7 @@ Cryptomator|Free encrypter for cloud storage|https://cryptomator.org/de/
 Google Drive|Cloud storage|https://www.google.com/intl/de/drive/download/
 VeraCrypt|For encrypting sensitive data|https://www.veracrypt.fr/en/Home.html
 Zotero|collect, organize, annotate, cite, and share research|https://www.zotero.org/
-
+ImgBurn|create .iso file|https://www.imgburn.com
 
 ## Firefox plugins
 Plugin|Application|Link
