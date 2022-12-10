@@ -37,5 +37,9 @@ network={
 * ```sudo apt-get update && sudo apt-get upgrade -y && sudo apt autoremove -y && clear```
 
 # Pihole  
+## Pihole customized block page
+* ```nano /etc/pihole/pihole-FTL.conf```  
+* add ```BLOCKINGMODE=IP``` to file  
+
 
 # OpenVPN  
