@@ -44,6 +44,9 @@ Send later|send email on a specific date/time|https://addons.thunderbird.net/de/
 2. Copy the Excel table to Notepad++
 3. Replace all tabs with |  
 
+## Use Github with a Raspberry Pi
+1. 
+
 # How to create a bootable USB-device with the Windows tools
 1. start ```diskpart.exe``` via command line, you may want to exit GoogleDrive first!
 2. ```list disk```
