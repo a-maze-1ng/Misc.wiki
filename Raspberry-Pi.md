@@ -1,8 +1,11 @@
 # Software recommendations
-* [SD Card Formatter](https://www.sdcard.org/downloads/formatter/)
-* [Balena Etcher](https://www.balena.io/etcher/)
-* [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/)
-* [Putty](https://www.putty.org/)
+Program|Application|Link
+|---|---|---|
+SD Card Formatter|Format SD Cards|https://www.sdcard.org/downloads/formatter/
+Balena Etcher|Flash OS images to SD cards|https://www.balena.io/etcher/
+Win32DiskImager|write a raw disk image to a removable device or backup a removable device|https://sourceforge.net/projects/win32diskimager/
+Putty|PuTTY is an SSH and telnet client|https://www.putty.org/
+WinSCP|WinSCP is a SFTP client and FTP client|https://winscp.net/eng/download.php
 
 # Standard Setup
 ## Wifi connection
