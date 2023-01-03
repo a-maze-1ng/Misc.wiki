@@ -19,6 +19,9 @@ VeraCrypt|For encrypting sensitive data|https://www.veracrypt.fr/en/Home.html
 Zotero|collect, organize, annotate, cite, and share research|https://www.zotero.org/
 ImgBurn|create .iso file|https://www.imgburn.com
 7zip|file archiver|https://7-zip.org/
+WinMerge|WinMerge is an Open Source differencing and merging tool for Windows|https://winmerge.org
+
+
 
 ## Firefox plugins
 Plugin|Application|Link
