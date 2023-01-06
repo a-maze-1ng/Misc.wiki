@@ -20,7 +20,7 @@ Zotero|collect, organize, annotate, cite, and share research|https://www.zotero.
 ImgBurn|create .iso file|https://www.imgburn.com
 7zip|file archiver|https://7-zip.org/
 WinMerge|WinMerge is an Open Source differencing and merging tool for Windows|https://winmerge.org
-
+Total Commander|File manager|https://www.ghisler.com/
 
 
 ## Firefox plugins
