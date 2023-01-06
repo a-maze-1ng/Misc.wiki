@@ -25,6 +25,8 @@ USB Flash Drives Control|provides quick access to control the way in which USB f
 ShellExView|displays the details of shell extensions installed on your computer, and allows you to easily disable and enable each shell extension.|https://www.nirsoft.net/utils/shexview.html
 
 
+
+
 ## Firefox plugins
 Plugin|Application|Link
 |---|---|---|
@@ -33,6 +35,8 @@ HTTPS everywere|Enabling HTTPS encryption automatically on sites that are known 
 Leech Block|Simple productivity tool designed to block those time-wasting sites|https://addons.mozilla.org/en-US/firefox/addon/leechblock-ng/
 Simple Translate|Quickly translate selected or typed text on web pages|https://addons.mozilla.org/en-US/firefox/addon/simple-translate/
 Zotero|collect, organize, annotate, cite, and share research|https://www.zotero.org/download/
+
+
 
 ## Thunderbird plugins
 Plugin|Application|Link
@@ -43,6 +47,14 @@ Identity Chooser|Identity Chooser helps you to always use the correct identity w
 Manually sort folders|allows you to manually sort (order) your folders|https://addons.thunderbird.net/de/thunderbird/addon/manually-sort-folders
 Minimize on Close|minimize thunderbird instead of closing the app|https://addons.thunderbird.net/de/thunderbird/addon/minimize-on-close
 Send later|send email on a specific date/time|https://addons.thunderbird.net/de/thunderbird/addon/send-later-3
+
+
+# PC troubleshooting
+Program|Application|Link
+|---|---|---|
+MemTest|tests the RAM in your computer for faults|https://www.memtest86.com/
+GPU-Z|provide vital information about your video card and graphics processor|https://www.techpowerup.com/gpuz/
+
 
 # Github related stuff
 ## How to insert table in github
