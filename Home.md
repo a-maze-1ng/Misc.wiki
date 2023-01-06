@@ -22,7 +22,7 @@ ImgBurn|create .iso file|https://www.imgburn.com
 WinMerge|WinMerge is an Open Source differencing and merging tool for Windows|https://winmerge.org
 Total Commander|File manager|https://www.ghisler.com/
 USB Flash Drives Control|provides quick access to control the way in which USB flash drives are used on your computer|https://www.binisoft.org/
-
+ShellExView|displays the details of shell extensions installed on your computer, and allows you to easily disable and enable each shell extension.|https://www.nirsoft.net/utils/shexview.html
 
 
 ## Firefox plugins
