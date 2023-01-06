@@ -21,6 +21,8 @@ ImgBurn|create .iso file|https://www.imgburn.com
 7zip|file archiver|https://7-zip.org/
 WinMerge|WinMerge is an Open Source differencing and merging tool for Windows|https://winmerge.org
 Total Commander|File manager|https://www.ghisler.com/
+USB Flash Drives Control|provides quick access to control the way in which USB flash drives are used on your computer|https://www.binisoft.org/
+
 
 
 ## Firefox plugins
