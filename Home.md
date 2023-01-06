@@ -49,7 +49,7 @@ Minimize on Close|minimize thunderbird instead of closing the app|https://addons
 Send later|send email on a specific date/time|https://addons.thunderbird.net/de/thunderbird/addon/send-later-3
 
 
-# PC troubleshooting
+## PC troubleshooting
 Program|Application|Link
 |---|---|---|
 MemTest|tests the RAM in your computer for faults|https://www.memtest86.com/
