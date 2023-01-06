@@ -2,7 +2,7 @@
 Program|Application|Link
 |---|---|---|
 MemTest|tests the RAM in your computer for faults|https://www.memtest86.com/
-
+GPU-Z|provide vital information about your video card and graphics processor|https://www.techpowerup.com/gpuz/
 
 # Windows Shortcuts
 `CTRL + WIN + SHIFT + B` --> restart graphic driver  
