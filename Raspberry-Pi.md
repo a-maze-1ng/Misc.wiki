@@ -42,6 +42,7 @@ network={
 ## Cron job
 * ```crontab -e``` if the script should run as pi user  
 * ```sudo crontab -e``` if the script should run with root privileges  
+
 example:  
 ``` 
 0 3 */7 * * pihole -up > /home/pi/pihole_up_cronjob.log                #every 7days at 3:00 update pihole and write to a logfile
