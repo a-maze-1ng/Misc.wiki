@@ -39,6 +39,18 @@ network={
 ## Update the all installed packages
 * ```sudo apt-get update && sudo apt-get upgrade -y && sudo apt autoremove -y && clear```
 
+## Cron job
+* ```crontab -e``` if the script should run as pi user  
+* ```sudo crontab -e``` if the script should run with root privileges  
+example:  
+``` 
+0 3 */7 * * pihole -up > /home/pi/pihole_up_cronjob.log                #every 7days at 3:00 update pihole and write to a logfile
+0 3 */7 * * python /home/pi/test.py > /home/pi/pihole_up_cronjob.log   #every 7days at 3:00 run test script and write to logfile
+@reboot python /home/pi/test.py > /home/pi/pihole_up_cronjob.log       #at reboot run test script and write to logfile
+@reboot python /home/pi/test.py >/dev/null 2>&1                        #at reboot run test script, no logfile!
+```
+
+
 # Pihole  
 ## Pihole customized block page
 * ```nano /etc/pihole/pihole-FTL.conf```  
@@ -46,3 +58,4 @@ network={
 
 
 # OpenVPN  
+
