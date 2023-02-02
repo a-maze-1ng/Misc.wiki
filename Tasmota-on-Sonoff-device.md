@@ -15,3 +15,5 @@ https://www.youtube.com/watch?v=H6YUWkeSZNU
 6. Connect FTDI with Sonoff device -> Windows sound for pluging in USB device -> hold down the button for 5s -> LED of Sonoff should be not on  
 7. Select COM port and firmware in ESP Easy  
 8. Flash  
+9. After ```Flash complete``` message -> disconnect -> connect Sonoff device  
+10. 
