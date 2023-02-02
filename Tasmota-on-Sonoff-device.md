@@ -1,4 +1,7 @@
 # Flash Tasmota firmware on sonoff device  
+## Good tutorial  
+https://www.youtube.com/watch?v=H6YUWkeSZNU
+
 ## Software requierement  
 1. https://github.com/letscontrolit/ESPEasy/releases  
 2. https://www.compuphase.com/software_termite.htm  
