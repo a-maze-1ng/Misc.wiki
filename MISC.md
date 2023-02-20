@@ -8,4 +8,7 @@
 
 # Create a dummy file with variable size
 `1 GB data file`  
-fsutil file createnew C:\dummy.txt 1073741824
+fsutil file createnew C:\dummy_1GB.txt 1073741824
+
+`10 GB data file`
+fsutil file createnew C:\dummy_10GB.txt 10737418240
