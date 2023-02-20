@@ -7,7 +7,7 @@
 ![PC Front](https://github.com/a-maze-1ng/MISC/blob/main/pictures/PC_Front.png)  
 
 # PC - Power
-![PC Power](https://github.com/a-maze-1ng/MISC/blob/main/pictures/PC_Power.png)  
+![PC Power](https://github.com/a-maze-1ng/MISC/blob/main/pictures/PC_power.png)  
 
 # Create a dummy file with variable size
 `1 GB data file`  
