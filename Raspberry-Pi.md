@@ -51,6 +51,16 @@ example:
 @reboot python /home/pi/test.py >/dev/null 2>&1                        #at reboot run test script, no logfile!
 ```
 
+get full cron log  
+```
+cd /var/log
+cat syslog.1 syslog | grep CRON
+```
+
+https://askubuntu.com/questions/222512/cron-info-no-mta-installed-discarding-output-error-in-the-syslog  
+```
+0 3 * * * cmd  >> /some/log/file 2>&1
+```
 
 # Pihole  
 ## Pihole customized block page
