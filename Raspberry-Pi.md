@@ -77,14 +77,14 @@ example:
 0 3 */7 * * python /home/pi/test.py >> /home/pi/test.log 2>&1
 ```
 # 3. - Pihole  
-## Pihole customized block page
+## 3.1 - Pihole customized block page
 * ```nano /etc/pihole/pihole-FTL.conf```  
 * add ```BLOCKINGMODE=IP``` to file  
 
-## 3.1 - Unbound root hints
+## 3.2 - Unbound root hints
 ```wget https://www.internic.net/domain/named.root -qO- | sudo tee /var/lib/unbound/root.hints```  
 
-## 3.2 - For Android ads  
+## 3.3 - For Android ads  
 Android apps are allowed by default to use an own DNS-server.  
 A workaround is to block port 53 and 853 on the Router  
 
@@ -94,7 +94,7 @@ Internet -> Filter -> Listen -> Netzwerkanwendung (Dropdown-Menü)
 ![Pic2](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/02%20-%20Block%20Port%2053%20and%20853.png)  
 ![Pic3](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/03%20-%20Block%20Port%2053%20and%20853.png)  
 
-## 3.3 - Pihole DNS @ Fritz!Box  
+## 3.4 - Pihole DNS @ Fritz!Box  
 Internet -> Zugangsdaten -> DNS-Server  
 ![Pic1](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/01%20-%20DNS-Server.png)  
 
@@ -102,7 +102,7 @@ Heimnetz -> Netzwerk -> Netzwerkeinstellungen -> IPv4-Einstellungen
 ![Pic2](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/02%20-%20DNS-Server.png)  
 ![Pic3](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/03%20-%20DNS-Server.png)   
 
-## 3.4 - Dynamic DNS with noip  
+## 3.5 - Dynamic DNS with noip  
 Free service: [NoIP](https://www.noip.com/)  
 * register and setup  
 
