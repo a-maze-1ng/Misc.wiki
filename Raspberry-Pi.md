@@ -67,7 +67,6 @@ cat syslog.1 syslog | grep CRON
 
 https://askubuntu.com/questions/222512/cron-info-no-mta-installed-discarding-output-error-in-the-syslog  
 This version works flawless!
-
 ```
 0 3 * * * cmd  >> /some/log/file 2>&1
 ```
@@ -81,10 +80,6 @@ example:
 ## Pihole customized block page
 * ```nano /etc/pihole/pihole-FTL.conf```  
 * add ```BLOCKINGMODE=IP``` to file  
-
-## Start NoIP (DCU) service automatically  
-* ```nano /etc/rc.local```  
-* add ```/usr/local/bin/noip2 &``` before ```exit 0```  
 
 ## Unbound root hints
 ```wget https://www.internic.net/domain/named.root -qO- | sudo tee /var/lib/unbound/root.hints```  
@@ -122,3 +117,10 @@ https://github.com/Nyr/openvpn-install
 
 ## Unblock ports for VPN @Fritz!Box  
 ![Pic1](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/01%20-%20Ports.png)  
+
+## Install NoIP (DUC) dynamic update client
+[NoIP - DUC - install](https://www.noip.com/support/knowledgebase/install-ip-duc-onto-raspberry-pi)
+
+## Start NoIP (DUC) dynamic update client automatically  
+* ```nano /etc/rc.local```  
+* add ```/usr/local/bin/noip2 &``` before ```exit 0```  
