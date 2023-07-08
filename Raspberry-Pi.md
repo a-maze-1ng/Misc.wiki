@@ -68,7 +68,8 @@ https://askubuntu.com/questions/222512/cron-info-no-mta-installed-discarding-out
 * add ```BLOCKINGMODE=IP``` to file  
 
 ## For Android ads  
-Android apps are allowed by default to use an own DNS-server. A workaround is to block port 53 on the Router  
+Android apps are allowed by default to use an own DNS-server.  
+A workaround is to block port 53 and 853 on the Router  
 
 ### Block Port 53 @Fritz!Box  
 Internet -> Filter -> Listen -> Netzwerkanwendung (Dropdown-Menü)  
@@ -84,5 +85,18 @@ Heimnetz -> Netzwerk -> Netzwerkeinstellungen -> IPv4-Einstellungen
 ![Pic2](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/02%20-%20DNS-Server.png)  
 ![Pic3](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/03%20-%20DNS-Server.png)   
 
+## Dynamic DNS with noip  
+Free service: [NoIP](https://www.noip.com/)  
+* register and setup  
+
 # OpenVPN  
+Tutorial (sempervideo):  
+[Video 2](https://www.youtube.com/watch?v=QOoMLh-fb54)  
+[Video 3](https://www.youtube.com/watch?v=HCPSUPz91r8)  
+[Video 4](https://www.youtube.com/watch?v=Hw3PYoDzihY)  
+
+Install for RPi:  
 https://github.com/Nyr/openvpn-install  
+
+## Unblock ports for VPN @Fritz!Box  
+![Pic1](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/01%20-%20Ports.png)  
