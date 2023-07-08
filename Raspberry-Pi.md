@@ -71,7 +71,7 @@ https://askubuntu.com/questions/222512/cron-info-no-mta-installed-discarding-out
 Android apps are allowed by default to use an own DNS-server.  
 A workaround is to block port 53 and 853 on the Router  
 
-### Block Port 53 @Fritz!Box  
+### Block Port 53 and 853 @Fritz!Box  
 Internet -> Filter -> Listen -> Netzwerkanwendung (Dropdown-Menü)  
 ![Pic1](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/01%20-%20Block%20Port%2053%20and%20853.png)  
 ![Pic2](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/02%20-%20Block%20Port%2053%20and%20853.png)  
