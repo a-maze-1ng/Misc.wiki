@@ -66,10 +66,16 @@ cat syslog.1 syslog | grep CRON
 ```
 
 https://askubuntu.com/questions/222512/cron-info-no-mta-installed-discarding-output-error-in-the-syslog  
+This version works flawless!
+
 ```
 0 3 * * * cmd  >> /some/log/file 2>&1
 ```
 
+example:  
+```
+0 3 */7 * * python /home/pi/test.py >> /home/pi/test.log 2>&1                #every 7days at 3:00 + write to a logfile
+```
 # Pihole  
 ## Pihole customized block page
 * ```nano /etc/pihole/pihole-FTL.conf```  
