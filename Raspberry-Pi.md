@@ -8,6 +8,13 @@ Putty|PuTTY is an SSH and telnet client|https://www.putty.org/
 WinSCP|WinSCP is a SFTP client and FTP client|https://winscp.net/eng/download.php
 
 # Standard Setup
+
+## Use RPi-Imager  
+[Raspberry Pi OS](https://www.raspberrypi.com/software/)  
+
+**Select Menu and set user, password, ssh and WiFi (optional)**  
+**pi//raspberry user//password does not work anymore!**  
+
 ## Wifi connection
 * create ```wpa_supplicant.conf``` in ```/boot```
 * use any text editor and edit the ```wpa_supplicant.conf``` file and add:
