@@ -1,4 +1,4 @@
-# Software recommendations
+# 1. - Software recommendations
 Program|Application|Link
 |---|---|---|
 SD Card Formatter|Format SD Cards|https://www.sdcard.org/downloads/formatter/
@@ -7,9 +7,9 @@ Win32DiskImager|write a raw disk image to a removable device or backup a removab
 Putty|PuTTY is an SSH and telnet client|https://www.putty.org/
 WinSCP|WinSCP is a SFTP client and FTP client|https://winscp.net/eng/download.php
 
-# Standard Setup
+# 2. - Standard Setup
 
-## Use RPi-Imager  
+## 2.1 - Use RPi-Imager  
 [Raspberry Pi OS](https://www.raspberrypi.com/software/)  
 
 **Select Menu and set user, password, ssh and WiFi (optional)**  
