@@ -77,8 +77,12 @@ Internet -> Filter -> Listen -> Netzwerkanwendung (Dropdown-Menü)
 ![Pic3](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/03%20-%20Block%20Port%2053%20and%20853.png)  
 
 ## Pihole DNS @ Fritz!Box  
-Internet -> Zugangsdaten -> DNS-Server
+Internet -> Zugangsdaten -> DNS-Server  
+![Pic1](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/01%20-%20DNS-Server.png)  
+
 Heimnetz -> Netzwerk -> Netzwerkeinstellungen -> IPv4-Einstellungen  
+![Pic2](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/02%20-%20DNS-Server.png)  
+![Pic3](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/03%20-%20DNS-Server.png)   
 
 # OpenVPN  
 https://github.com/Nyr/openvpn-install  
