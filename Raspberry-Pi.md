@@ -1,4 +1,4 @@
-# 1. - Software recommendations
+#1 1. - Software recommendations
 Program|Application|Link
 |---|---|---|
 SD Card Formatter|Format SD Cards|https://www.sdcard.org/downloads/formatter/
