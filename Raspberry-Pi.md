@@ -76,6 +76,8 @@ Internet -> Filter -> Listen -> Netzwerkanwendung (Dropdown-Menü)
 [Pic 2](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/02%20-%20Block%20Port%2053%20and%20853.png)  
 [Pic 3](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/03%20-%20Block%20Port%2053%20and%20853.png)  
 
+![Pic1](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/01%20-%20Block%20Port%2053%20and%20853.png)
+
 ## Pihole DNS @ Fritz!Box  
 Internet -> Zugangsdaten -> DNS-Server
 Heimnetz -> Netzwerk -> Netzwerkeinstellungen -> IPv4-Einstellungen  
