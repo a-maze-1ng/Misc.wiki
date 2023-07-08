@@ -71,4 +71,4 @@ https://askubuntu.com/questions/222512/cron-info-no-mta-installed-discarding-out
 Android apps are allowed by default to use an own DNS-server. A workaround is to block port 53 on the Router  
 
 # OpenVPN  
-
+https://github.com/Nyr/openvpn-install  
