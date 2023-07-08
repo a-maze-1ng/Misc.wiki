@@ -74,7 +74,7 @@ This version works flawless!
 
 example:  
 ```
-0 3 */7 * * python /home/pi/test.py >> /home/pi/test.log 2>&1                #every 7days at 3:00 + write to a logfile
+0 3 */7 * * python /home/pi/test.py >> /home/pi/test.log 2>&1  #every 7days at 3:00 + write to a logfile
 ```
 # Pihole  
 ## Pihole customized block page
