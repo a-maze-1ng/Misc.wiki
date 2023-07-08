@@ -15,8 +15,8 @@ WinSCP|WinSCP is a SFTP client and FTP client|https://winscp.net/eng/download.ph
 **Select Menu and set user, password, ssh and WiFi (optional)**  
 **pi//raspberry user//password does not work anymore!**  
 
-## Manual setup
-### Wifi connection
+## 2.2 - Manual setup
+### 2.2.1 - Wifi connection
 * create ```wpa_supplicant.conf``` in ```/boot```
 * use any text editor and edit the ```wpa_supplicant.conf``` file and add:
 ```
@@ -32,22 +32,22 @@ network={
 }
 ```
 
-### Activate SSH connection
+### 2.2.2 - Activate SSH connection
 * create a file ```ssh``` in ```/boot```
 
-### Change Timezone and Hostname
+### 2.2.3 - Change Timezone and Hostname
 * Use [Putty](https://www.putty.org/) and the RPi IP-adress to connect via SSH
 * ```raspi-config```
 * Change Timezone and setup a new Hostname
 
-### Change standard password
+### 2.2.4 - Change standard password
 * ```passwd```
 * ```sudo passwd```
 
-### Update the all installed packages
+### 2.2.5 - Update the all installed packages
 * ```sudo apt-get update && sudo apt-get upgrade -y && sudo apt autoremove -y && clear```
 
-### Cron job
+### 2.2.6 - Cron job
 * ```crontab -e``` if the script should run as pi user  
 * ```sudo crontab -e``` if the script should run with root privileges  
 
@@ -76,15 +76,15 @@ example:
 #every 7days at 3:00 + write to a logfile
 0 3 */7 * * python /home/pi/test.py >> /home/pi/test.log 2>&1
 ```
-# Pihole  
+# 3. - Pihole  
 ## Pihole customized block page
 * ```nano /etc/pihole/pihole-FTL.conf```  
 * add ```BLOCKINGMODE=IP``` to file  
 
-## Unbound root hints
+## 3.1 - Unbound root hints
 ```wget https://www.internic.net/domain/named.root -qO- | sudo tee /var/lib/unbound/root.hints```  
 
-## For Android ads  
+## 3.2 - For Android ads  
 Android apps are allowed by default to use an own DNS-server.  
 A workaround is to block port 53 and 853 on the Router  
 
@@ -94,7 +94,7 @@ Internet -> Filter -> Listen -> Netzwerkanwendung (Dropdown-Menü)
 ![Pic2](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/02%20-%20Block%20Port%2053%20and%20853.png)  
 ![Pic3](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/03%20-%20Block%20Port%2053%20and%20853.png)  
 
-## Pihole DNS @ Fritz!Box  
+## 3.3 - Pihole DNS @ Fritz!Box  
 Internet -> Zugangsdaten -> DNS-Server  
 ![Pic1](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/01%20-%20DNS-Server.png)  
 
@@ -102,11 +102,11 @@ Heimnetz -> Netzwerk -> Netzwerkeinstellungen -> IPv4-Einstellungen
 ![Pic2](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/02%20-%20DNS-Server.png)  
 ![Pic3](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/03%20-%20DNS-Server.png)   
 
-## Dynamic DNS with noip  
+## 3.4 - Dynamic DNS with noip  
 Free service: [NoIP](https://www.noip.com/)  
 * register and setup  
 
-# OpenVPN  
+# 4. - OpenVPN  
 Tutorial (sempervideo):  
 [Video 2](https://www.youtube.com/watch?v=QOoMLh-fb54)  
 [Video 3](https://www.youtube.com/watch?v=HCPSUPz91r8)  
@@ -115,12 +115,12 @@ Tutorial (sempervideo):
 Install for RPi:  
 https://github.com/Nyr/openvpn-install  
 
-## Unblock ports for VPN @Fritz!Box  
+## 4.1 - Unblock ports for VPN @Fritz!Box  
 ![Pic1](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/01%20-%20Ports.png)  
 
-## Install NoIP (DUC) dynamic update client
+## 4.2 - Install NoIP (DUC) dynamic update client
 [NoIP - DUC - install](https://www.noip.com/support/knowledgebase/install-ip-duc-onto-raspberry-pi)
 
-## Start NoIP (DUC) dynamic update client automatically  
+## 4.3 - Start NoIP (DUC) dynamic update client automatically  
 * ```nano /etc/rc.local```  
 * add ```/usr/local/bin/noip2 &``` before ```exit 0```  
