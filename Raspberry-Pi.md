@@ -15,7 +15,8 @@ WinSCP|WinSCP is a SFTP client and FTP client|https://winscp.net/eng/download.ph
 **Select Menu and set user, password, ssh and WiFi (optional)**  
 **pi//raspberry user//password does not work anymore!**  
 
-## Wifi connection
+## Manual setup
+### Wifi connection
 * create ```wpa_supplicant.conf``` in ```/boot```
 * use any text editor and edit the ```wpa_supplicant.conf``` file and add:
 ```
@@ -31,22 +32,22 @@ network={
 }
 ```
 
-## Activate SSH connection
+### Activate SSH connection
 * create a file ```ssh``` in ```/boot```
 
-## Change Timezone and Hostname
+### Change Timezone and Hostname
 * Use [Putty](https://www.putty.org/) and the RPi IP-adress to connect via SSH
 * ```raspi-config```
 * Change Timezone and setup a new Hostname
 
-## Change standard password
+### Change standard password
 * ```passwd```
 * ```sudo passwd```
 
-## Update the all installed packages
+### Update the all installed packages
 * ```sudo apt-get update && sudo apt-get upgrade -y && sudo apt autoremove -y && clear```
 
-## Cron job
+### Cron job
 * ```crontab -e``` if the script should run as pi user  
 * ```sudo crontab -e``` if the script should run with root privileges  
 
