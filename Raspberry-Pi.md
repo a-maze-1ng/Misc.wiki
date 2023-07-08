@@ -75,6 +75,11 @@ https://askubuntu.com/questions/222512/cron-info-no-mta-installed-discarding-out
 * ```nano /etc/pihole/pihole-FTL.conf```  
 * add ```BLOCKINGMODE=IP``` to file  
 
+## Start NoIP (DCU) service automatically  
+* ```nano /etc/rc.local```  
+* add ```/usr/local/bin/noip2 &``` before ```exit 0```  
+
+
 ## For Android ads  
 Android apps are allowed by default to use an own DNS-server.  
 A workaround is to block port 53 and 853 on the Router  
