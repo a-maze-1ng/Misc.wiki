@@ -86,6 +86,8 @@ example:
 * ```nano /etc/rc.local```  
 * add ```/usr/local/bin/noip2 &``` before ```exit 0```  
 
+## Unbound root hints
+```wget https://www.internic.net/domain/named.root -qO- | sudo tee /var/lib/unbound/root.hints```  
 
 ## For Android ads  
 Android apps are allowed by default to use an own DNS-server.  
