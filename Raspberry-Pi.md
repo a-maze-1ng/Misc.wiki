@@ -72,7 +72,7 @@ Android apps are allowed by default to use an own DNS-server. A workaround is to
 
 ### Block Port 53 @Fritz!Box  
 Internet -> Filter -> Listen -> Netzwerkanwendung (Dropdown-Menü)  
-Pic1  
+[Pic 1](pictures/fritzbox/01 - Block Port 53 and 853.png)  
 
 ## Pihole DNS @ Fritz!Box  
 Internet -> Zugangsdaten -> DNS-Server
