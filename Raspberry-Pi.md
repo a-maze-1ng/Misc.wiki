@@ -85,7 +85,7 @@ example:
 ```wget https://www.internic.net/domain/named.root -qO- | sudo tee /var/lib/unbound/root.hints```  
 
 ## 3.3 - For Android ads  
-[Youtube Link](https://www.youtube.com/watch?v=ir5IF-DlHhc&t=325s)
+[Youtube Link](https://www.youtube.com/watch?v=ir5IF-DlHhc&t=325s)  
 Android apps are allowed by default to use an own DNS-server.  
 A workaround is to block port 53 and 853 on the Router  
 
