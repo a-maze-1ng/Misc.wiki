@@ -15,7 +15,7 @@ WinSCP|WinSCP is a SFTP client and FTP client|https://winscp.net/eng/download.ph
 Select Menu and set user, password, ssh and WiFi (optional)  
 pi//raspberry user//password does not work anymore!  
 
-** create pi as a standard user! see pihol **  
+**create pi as a standard user! see pihole**  
 
 ## 2.2 - Manual setup
 ### 2.2.1 - Wifi connection
