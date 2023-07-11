@@ -12,8 +12,10 @@ WinSCP|WinSCP is a SFTP client and FTP client|https://winscp.net/eng/download.ph
 ## 2.1 - Use RPi-Imager  
 [Raspberry Pi OS](https://www.raspberrypi.com/software/)  
 
-**Select Menu and set user, password, ssh and WiFi (optional)**  
-**pi//raspberry user//password does not work anymore!**  
+Select Menu and set user, password, ssh and WiFi (optional)  
+pi//raspberry user//password does not work anymore!  
+
+** create pi as a standard user! see pihol **  
 
 ## 2.2 - Manual setup
 ### 2.2.1 - Wifi connection
