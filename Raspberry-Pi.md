@@ -128,7 +128,7 @@ Tutorial (sempervideo):
 Install for RPi:  
 https://github.com/Nyr/openvpn-install  
 
-** Achtung: die noip adresse als public ip angeben xyz@ddns.net  **
+Achtung: die noip adresse als public ip angeben xyz@ddns.net  
 
 ## 4.1 - Unblock ports for VPN @Fritz!Box  
 ![Pic1](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/01%20-%20Ports.png)  
