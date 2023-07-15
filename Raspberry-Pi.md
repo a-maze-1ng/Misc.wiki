@@ -55,10 +55,16 @@ network={
 
 example:  
 ``` 
-0 3 */7 * * pihole -up > /home/pi/pihole_up_cronjob.log                #every 7days at 3:00 update pihole and write to a logfile
-0 3 */7 * * python /home/pi/test.py > /home/pi/pihole_up_cronjob.log   #every 7days at 3:00 run test script and write to logfile
-@reboot python /home/pi/test.py > /home/pi/pihole_up_cronjob.log       #at reboot run test script and write to logfile
-@reboot python /home/pi/test.py >/dev/null 2>&1                        #at reboot run test script, no logfile!
+#variables
+home_dir = /home/pi/scripts/
+logfile_dir = /home/pi/logfiles/
+timestamp=date +20%y_%m_%d_%H_%M_%S
+
+# update pihole system at reboot
+@reboot python ${home_dir}update_pihole.py >> ${logfile_dir}log_update_pihole_reboot_$(${timestamp}).log 2>&1
+
+# update pihole system every 7days at 3am
+0 3 */7 * * python ${home_dir}update_pihole.py >> ${logfile_dir}log_update_pihole_7days_$(${timestamp}).log 2>&1
 ```
 
 get full cron log  
