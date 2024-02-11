@@ -8,17 +8,24 @@
 6. ```sudo visudo```  
 7. Add ```pi``` user to root privilege ```pi    ALL=(ALL:ALL) ALL```  
 8. ```sudo apt-get install samba cups -y```  
+8.2 ``` sudo apt install printer-driver-splix``` install printer driver
 9. Backup cupsd.conf ```sudo cp /etc/cups/cupsd.conf /etc/cups/cupsd.conf_backup```  
 10. ```sudo nano /etc/cups/cupsd.conf```  
 11. Change```Listen 0.0.0.0:631``` in cupsd.conf
-12. Add ```ServerAlias *``` ```Allow 192.168.178.0/24```  
-![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/508574a0-3742-4bd9-b985-21cfedd3f6c1)
+12. Add ```ServerAlias *``` ```Allow all```  
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/21c0437f-17e4-495f-9d26-3fa7c4d9999d)
 13. ```sudo gpasswd -a pi lpadmin```  
 14. ```sudo systemctl enable cups```  
 15. ```sudo systemctl start cups```  
-16. set up printer ```https:\\IP-Adress:631```
+16. set up printer ```https:\\<IP-Adress>:631```
+16.1   
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/ab2463c4-3fe7-4b7a-bbef-14e99ab909bf)  
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/82897bf4-3d07-4350-8c77-0211cca5a358)  
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/b217b080-95ee-4934-909c-2b4a97cc9113)  
+
 17. ```sudo nano /etc/samba/smb.conf```  
-![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/9993d750-2293-484f-9f7d-2cc074acb72b)   
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/67a6d601-c356-4e61-a615-a45d318bdf51)   
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/f7d91ca6-affa-4a8a-b546-040f163706cc)  
 18. ```sudo systemctl enable smbd```  
 19. ```sudo systemctl start smbd```  
 20.
