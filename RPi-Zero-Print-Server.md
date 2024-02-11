@@ -1,4 +1,5 @@
-# Aim: integrating offline printers into the network using a raspberry pi zero  
+# Aim:  
+Integrating offline printers into the network using a raspberry pi zero  
 ## Installation  
 1. Install ```Raspberry Pi OS (Legacy, 32-bit)``` with Raspberry Pi Imager  
 2. ```sudo apt-get update```  
