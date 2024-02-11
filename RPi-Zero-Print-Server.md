@@ -23,5 +23,10 @@
 ![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/09e9557d-ebee-45f7-a630-d0f9160cf15b)  
 18. ```sudo systemctl enable smbd```  
 19. ```sudo systemctl start smbd```  
+20.
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/b80f5bde-e562-45ea-909d-10e3630642fe)  
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/fd4ddb14-a2a4-430f-b33a-4279e63cbb07)  
+
+
 
 
