@@ -16,4 +16,12 @@
 13. ```sudo gpasswd -a pi lpadmin```  
 14. ```sudo systemctl enable cups```  
 15. ```sudo systemctl start cups```  
+16. set up printer ```https:\\IP-Adress:631```
+17. ```sudo nano /etc/samba/smb.conf```  
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/adb7b3bc-d532-455d-b64d-a67b580d7be0)  
+
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/09e9557d-ebee-45f7-a630-d0f9160cf15b)  
+18. ```sudo systemctl enable smbd```  
+19. ```sudo systemctl start smbd```  
+
 
