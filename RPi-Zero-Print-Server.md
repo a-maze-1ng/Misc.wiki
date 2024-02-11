@@ -8,4 +8,9 @@
 6. ```sudo visudo```  
 7. Add ```pi``` user to root privilege ```pi    ALL=(ALL:ALL) ALL```  
 8. ```sudo apt-get install samba cups -y```  
-9. 
+9. Backup cupsd.conf ```sudo cp /etc/cups/cupsd.conf /etc/cups/cupsd.conf_backup```  
+10. ```sudo nano /etc/cups/cupsd.conf```  
+11. Remove ```Listen localhost:631``` in cupsd.conf
+12. Add ```Listen 631``` ```ServerAlias *``` ```Allow 192.168.178.0/24```  
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/e9c233cc-8925-416a-96ec-04ee819d9dbf) 
+13. 
