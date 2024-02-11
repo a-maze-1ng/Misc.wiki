@@ -34,7 +34,7 @@
 ![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/ba691849-9714-4a08-9c70-58e163b302f8)  
 21. use the right printer driver in Windows!
 
-## Source:
+## Source:  
 [https://community.element14.com/products/raspberry-pi/raspberrypi_projects/b/blog/posts/use-a-raspberry-pi-zero-w-as-a-wireless-print-server](https://community.element14.com/products/raspberry-pi/raspberrypi_projects/b/blog/posts/use-a-raspberry-pi-zero-w-as-a-wireless-print-server)  
 
 
