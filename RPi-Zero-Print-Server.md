@@ -12,5 +12,8 @@
 10. ```sudo nano /etc/cups/cupsd.conf```  
 11. Remove ```Listen localhost:631``` in cupsd.conf
 12. Add ```Listen 631``` ```ServerAlias *``` ```Allow 192.168.178.0/24```  
-![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/e9c233cc-8925-416a-96ec-04ee819d9dbf) 
-13. 
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/508574a0-3742-4bd9-b985-21cfedd3f6c1)
+13. ```sudo gpasswd -a pi lpadmin```  
+14. ```sudo systemctl enable cups```  
+15. ```sudo systemctl start cups```  
+
