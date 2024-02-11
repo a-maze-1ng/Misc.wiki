@@ -10,17 +10,15 @@
 8. ```sudo apt-get install samba cups -y```  
 9. Backup cupsd.conf ```sudo cp /etc/cups/cupsd.conf /etc/cups/cupsd.conf_backup```  
 10. ```sudo nano /etc/cups/cupsd.conf```  
-11. Remove ```Listen localhost:631``` in cupsd.conf
-12. Add ```Listen 631``` ```ServerAlias *``` ```Allow 192.168.178.0/24```  
+11. Change```Listen 0.0.0.0:631``` in cupsd.conf
+12. Add ```ServerAlias *``` ```Allow 192.168.178.0/24```  
 ![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/508574a0-3742-4bd9-b985-21cfedd3f6c1)
 13. ```sudo gpasswd -a pi lpadmin```  
 14. ```sudo systemctl enable cups```  
 15. ```sudo systemctl start cups```  
 16. set up printer ```https:\\IP-Adress:631```
 17. ```sudo nano /etc/samba/smb.conf```  
-![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/adb7b3bc-d532-455d-b64d-a67b580d7be0)  
-
-![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/09e9557d-ebee-45f7-a630-d0f9160cf15b)  
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/9993d750-2293-484f-9f7d-2cc074acb72b)   
 18. ```sudo systemctl enable smbd```  
 19. ```sudo systemctl start smbd```  
 20.
