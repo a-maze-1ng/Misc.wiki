@@ -29,8 +29,11 @@
 18. ```sudo systemctl enable smbd```  
 19. ```sudo systemctl start smbd```  
 20.
-![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/b80f5bde-e562-45ea-909d-10e3630642fe)  
-![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/fd4ddb14-a2a4-430f-b33a-4279e63cbb07)  
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/d27913fe-570e-4794-8872-a7d0e43b3fa9)  
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/d72aafe0-9c41-401e-9684-daedbea09300)  
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/ba691849-9714-4a08-9c70-58e163b302f8)  
+21. use the right printer driver in Windows!
+
 
 
 
