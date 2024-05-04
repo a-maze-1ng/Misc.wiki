@@ -1,8 +1,4 @@
 # Stable settings - Nvidia 4090 overlocking  
 
-![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/85e0a35b-242b-42a3-a40c-0dc199aab8c0)  
-![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/54e751e4-85a2-4eca-a5f2-e28ca7d60767)  
-
-Power draw: 380W  
-Fixed fanspeed 51C -> 75C = 55%  
-Superposition benchmark -> performance -> 1080p Extreme -> >=21800 points
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/882797a3-4a72-4d09-96d3-7f2841a72552)  
+![grafik](https://github.com/a-maze-1ng/MISC/assets/105156333/86ec56fe-426f-4167-bde3-134ed35096db)  
