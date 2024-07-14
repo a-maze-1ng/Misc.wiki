@@ -21,3 +21,6 @@ fsutil file createnew E:\clear 999782731776
 fsutil file setvaliddata E:\clear 999782731776  
 fsutil file setzerodata offset=0 length=999782731776 E:\clear  
 del E:\clear  
+
+# Mailbox answer after 60s (GSM Code)  
+```**61*3311**30#```  
