@@ -139,3 +139,9 @@ Achtung: die noip adresse als public ip angeben xyz@ddns.net
 ## 4.3 - Start NoIP (DUC) dynamic update client automatically  
 * ```nano /etc/rc.local```  
 * add ```/usr/local/bin/noip2 &``` before ```exit 0```  
+
+# 5 - Backup Raspberry Pi SD Card
+* Close GoogleDrive Application  
+* Use Win32DiskImager  
+* Create .img from SD-Card  
+* Compress .img file in the .bz2 format (e.g.) with 7-zip  
