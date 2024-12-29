@@ -3,3 +3,10 @@
 
 # Flash Tasmota
 1. Install Python  
+2. Open CMD as Admin
+3. ```python --version``` -> python version should be visible
+4. ```pip --version``` -> pip version should be visible
+5. ```python -m esptool --port COM4 read_flash 0x00000 0x100000 fwbackup.bin```
+6. ```python -m esptool --port COM4 erase_flash```
+7. ```python -m esptool write_flash 0x0 tasmota32.factory.bin```
+8. Config Tasmota
