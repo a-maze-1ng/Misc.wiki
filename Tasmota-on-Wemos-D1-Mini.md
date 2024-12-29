@@ -2,8 +2,10 @@
 ![WEMOS_D1_MINI](https://github.com/user-attachments/assets/434cdb89-6267-4edc-9ac1-e985f2562bf7)
 
 # Flash Tasmota with esptool and serial to usb adapter
+## Tasmota Tutorial  
 [https://tasmota.github.io/docs/Getting-Started/#__tabbed_1_3](https://tasmota.github.io/docs/Getting-Started/#__tabbed_1_3)
 
+## Download the correct firmware (ESP8266)  
 Make sure that you download the right .bin for ESP  
 [https://ota.tasmota.com/tasmota/](https://ota.tasmota.com/tasmota/)
 
