@@ -1,5 +1,5 @@
 # Pinout WEMOS D1 MINI
-![WEMOS_D1_MINI](https://github.com/user-attachments/assets/434cdb89-6267-4edc-9ac1-e985f2562bf7)
+![WEMOS_D1_MINI](https://github.com/user-attachments/assets/49f37f4b-6e4f-4015-a651-9436c0c0fcf5)
 
 # Flash Tasmota with esptool and USB to serial adapter
 ## Tasmota Tutorial  
