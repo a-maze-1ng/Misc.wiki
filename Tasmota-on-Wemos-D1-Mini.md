@@ -3,6 +3,10 @@
 
 # Flash Tasmota with esptool and serial to usb adapter
 [https://tasmota.github.io/docs/Getting-Started/#__tabbed_1_3](https://tasmota.github.io/docs/Getting-Started/#__tabbed_1_3)
+
+Make sure that you download the right .bin for ESP  
+[https://ota.tasmota.com/tasmota/](https://ota.tasmota.com/tasmota/)
+
 1. Install Python  
 2. Open CMD as Admin
 3. ```python --version``` -> python version should be visible
