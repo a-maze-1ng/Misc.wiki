@@ -85,7 +85,7 @@ example:
 0 3 */7 * * python /home/pi/test.py >> /home/pi/test.log 2>&1
 ```
 # 3. - Pihole  
-Größe SD-Karte: 32GB
+Größe SD-Karte: 32GB  
 Achtung es muss ein Nutzer Pi vorhanden sein!  
 Seit einiger Zeit muss über den RaspberryPi Imager explizit ein Nutzer vergeben werden!  
 [https://pi-hole.net/](https://pi-hole.net/)  
