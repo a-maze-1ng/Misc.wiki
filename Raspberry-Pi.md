@@ -141,7 +141,10 @@ Achtung: die noip adresse als public ip angeben xyz@ddns.net
 * ```nano /etc/rc.local```  
 * add ```/usr/local/bin/noip2 &``` before ```exit 0```  
 
-# 5 - Backup Raspberry Pi SD Card
+# 5 - Home Assistant
+Größe SD-Karte: 64GB
+
+# 6 - Backup Raspberry Pi SD Card
 * Close GoogleDrive Application  
 * Use Win32DiskImager  
 * Create .img from SD-Card  
