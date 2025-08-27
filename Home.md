@@ -9,7 +9,7 @@ Everything|Very fast search engine for NTFS partitions|https://www.voidtools.com
 Greenshot|Screenshot software with a good editor|https://getgreenshot.org/
 XnView|Easy way to cut images|https://www.xnview.com/de/xnview/
 IrfanView|Best picture/image viewer|https://www.irfanview.com/
-Inkscape|Image Editor (I like version 1.0.2)|https://inkscape.org/release/1.0.2/platforms/
+Inkscape|Image Editor (I like version 0.92.5)|https://inkscape.org/release/0.92.5/windows/64-bit/
 Notepad++|Best text editor|https://notepad-plus-plus.org/downloads/
 Firefox|Browser|https://www.mozilla.org/de/firefox/new/
 Thunderbird|Email client|https://www.thunderbird.net/de/
