@@ -107,7 +107,7 @@ Internet -> Filter -> Listen -> Netzwerkanwendung (Dropdown-Menü)
 ![Pic1](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/01%20-%20Block%20Port%2053%20and%20853.png)  
 ![Pic2](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/02%20-%20Block%20Port%2053%20and%20853.png)  
 ![Pic3](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/03%20-%20Block%20Port%2053%20and%20853.png)  
-<img width="1888" height="673" alt="grafik" src="https://github.com/user-attachments/assets/75596aaa-2b26-4343-bf09-c9f188328ea3" />
+![Pic4](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/04%20-%20Block%20Port%2053%20and%20853.png)  
 
 ## 3.4 - Pihole DNS @ Fritz!Box  
 Internet -> Zugangsdaten -> DNS-Server  
