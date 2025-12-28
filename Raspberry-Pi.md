@@ -140,7 +140,8 @@ Achtung: die noip adresse als public ip angeben xyz@ddns.net
 4.1 This server is behind NAT. What is the public IPv4 address or hostname?
 Public IPv4 address / hostname [xx.xx.xx.xx]: **xyz.ddns.net** (e.g. noip.com)
 5. activate port forwarding @ router
-6. 
+6. install noip duc on raspberry pi --> https://www.noip.com/support/knowledgebase/install-linux-3-x-dynamic-update-client-duc
+6.1 
 
 
 ## 4.1 - Unblock ports for VPN @Fritz!Box  
