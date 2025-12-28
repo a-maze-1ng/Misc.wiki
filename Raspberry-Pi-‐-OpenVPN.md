@@ -1,4 +1,4 @@
-# Step by step - update 2025-12-28  
+# Step by Step - Last Update: 2025-12-28  
 1. ```sudo -i```  
 2. [optional] ```raspi-config``` --> change hostname  
 3. ```apt-get update && apt-get upgrade -y && apt-get autoremove -y```  
