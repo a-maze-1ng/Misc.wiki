@@ -136,7 +136,10 @@ Achtung: die noip adresse als public ip angeben xyz@ddns.net
 1. sudo -i
 2. raspi-config --> change hostname
 3. apt-get update && apt-get upgrade -y && apt-get autoremove -y
-4. 
+4. https://github.com/Nyr/openvpn-install --> see installation script --> wget https://git.io/vpn -O openvpn-install.sh && bash openvpn-install.sh
+4.1 This server is behind NAT. What is the public IPv4 address or hostname?
+Public IPv4 address / hostname [xx.xx.xx.xx]: **<enter local IP-adress>**
+4.2 
 
 
 ## 4.1 - Unblock ports for VPN @Fritz!Box  
