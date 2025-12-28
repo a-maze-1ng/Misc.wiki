@@ -132,6 +132,13 @@ https://github.com/Nyr/openvpn-install
 
 Achtung: die noip adresse als public ip angeben xyz@ddns.net  
 
+**step by step**
+1. sudo -i
+2. raspi-config --> change hostname
+3. apt-get update && apt-get upgrade -y && apt-get autoremove -y
+4. 
+
+
 ## 4.1 - Unblock ports for VPN @Fritz!Box  
 ![Pic1](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/01%20-%20Ports.png)  
 
