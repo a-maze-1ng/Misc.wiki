@@ -85,18 +85,6 @@ example:
 0 3 */7 * * python /home/pi/test.py >> /home/pi/test.log 2>&1
 ```
 
-## 3.4 - Pihole DNS @ Fritz!Box  
-Internet -> Zugangsdaten -> DNS-Server  
-![Pic1](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/01%20-%20DNS-Server.png)  
-
-Heimnetz -> Netzwerk -> Netzwerkeinstellungen -> IPv4-Einstellungen  
-![Pic2](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/02%20-%20DNS-Server.png)  
-![Pic3](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/03%20-%20DNS-Server.png)   
-
-## 3.5 - Dynamic DNS with noip  
-Free service: [NoIP](https://www.noip.com/)  
-* register and setup  
-
 # 5 - Home Assistant
 Größe SD-Karte: 64GB
 
