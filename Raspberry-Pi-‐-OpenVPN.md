@@ -28,6 +28,6 @@ https://github.com/Nyr/openvpn-install
 # Unblock ports for VPN @Fritz!Box  
 ![Pic1](https://github.com/a-maze-1ng/MISC/blob/main/pictures/fritzbox/01%20-%20Ports.png)  
 
-#[Old] start NoIP (DUC) dynamic update client automatically  
+# [Old] start NoIP (DUC) dynamic update client automatically  
 * ```nano /etc/rc.local```  
 * add ```/usr/local/bin/noip2 &``` before ```exit 0```  
