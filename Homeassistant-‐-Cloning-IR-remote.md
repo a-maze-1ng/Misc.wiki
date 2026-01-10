@@ -1,4 +1,5 @@
 # Pinout
+* WEMOS D1 Mini Pinout = https://lastminuteengineers.com/wemos-d1-mini-pinout-reference/
 * Gelb = VCC  
 * Blau = GND  
 * Grün = Data Reciever = D5 = GPIO14  
