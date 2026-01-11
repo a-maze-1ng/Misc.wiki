@@ -13,6 +13,7 @@
 
 # IrScrutinizer
 * https://github.com/bengtmartensson/IrScrutinizer/releases  
+* https://www.hifi-remote.com/wiki/index.php?title=IrScrutinizer_Guide  
 * https://www.harctoolbox.org/arduino_nano.html  
 * https://www.harctoolbox.org/IrScrutinizer#General  
 * https://www.harctoolbox.org/Glossary.html#ProntoSemantics  
