@@ -17,3 +17,4 @@
 * https://www.harctoolbox.org/arduino_nano.html  
 * https://www.harctoolbox.org/IrScrutinizer#General  
 * https://www.harctoolbox.org/Glossary.html#ProntoSemantics  
+* https://github.com/bengtmartensson/IrScrutinizer  
