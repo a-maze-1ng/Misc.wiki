@@ -85,7 +85,8 @@ example:
 0 3 */7 * * python /home/pi/test.py >> /home/pi/test.log 2>&1
 ```
 # 3 - Useful commands
-* lsblk -> how large is the mounted sd card  
+```lsblk```  
+* how large is the mounted sd card  
 
 # 6 - Backup Raspberry Pi SD Card
 * Close GoogleDrive Application  
