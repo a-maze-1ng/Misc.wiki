@@ -26,6 +26,7 @@ ShellExView|displays the details of shell extensions installed on your computer,
 USBDeview|is a small utility that lists all USB devices that currently connected to your computer, as well as all USB devices that you previously used|https://www.nirsoft.net/utils/usb_devices_view.html
 7gif|play, pause, frame by frame playback of .gif animations|https://www.xtreme-lab.net/7gif/en/index.html
 Ventoy|create a bootable USB-stick, just copy the .iso on the USB drive|https://www.ventoy.net/en/index.html
+ext2fsd|access e.g. Raspberry Pi SD-card in Windows|https://sourceforge.net/projects/ext2fsd/
 
 
 ## Firefox plugins
