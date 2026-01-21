@@ -86,7 +86,7 @@ example:
 ```
 # 3 - Useful commands
 ```lsblk```  
-* how large is the mounted sd card  
+how large is the mounted sd card  
 
 # 6 - Backup Raspberry Pi SD Card
 * Close GoogleDrive Application  
