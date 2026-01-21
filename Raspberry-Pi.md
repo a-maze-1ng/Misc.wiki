@@ -93,3 +93,7 @@ Größe SD-Karte: 64GB
 * Use Win32DiskImager  
 * Create .img from SD-Card  
 * Compress .img file in the .bz2 format (e.g.) with 7-zip  
+
+# 7 - Access Raspberry Pi SD Card with Windows tools
+* Download and install ext2fsd -> https://sourceforge.net/projects/ext2fsd/  
+* Works on a virtual machine!  
