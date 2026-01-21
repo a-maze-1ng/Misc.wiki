@@ -85,9 +85,6 @@ example:
 0 3 */7 * * python /home/pi/test.py >> /home/pi/test.log 2>&1
 ```
 
-# 5 - Home Assistant
-Größe SD-Karte: 64GB
-
 # 6 - Backup Raspberry Pi SD Card
 * Close GoogleDrive Application  
 * Use Win32DiskImager  
