@@ -50,13 +50,11 @@ Manually sort folders|allows you to manually sort (order) your folders|https://a
 Minimize on Close|minimize thunderbird instead of closing the app|https://addons.thunderbird.net/de/thunderbird/addon/minimize-on-close
 Send later|send email on a specific date/time|https://addons.thunderbird.net/de/thunderbird/addon/send-later-3
 
-
 ## PC troubleshooting
 Program|Application|Link
 |---|---|---|
 MemTest|tests the RAM in your computer for faults|https://www.memtest86.com/
 GPU-Z|provide vital information about your video card and graphics processor|https://www.techpowerup.com/gpuz/
-
 
 # Github related stuff
 ## How to insert table in github
@@ -64,8 +62,8 @@ GPU-Z|provide vital information about your video card and graphics processor|htt
 2. Copy the Excel table to Notepad++
 3. Replace all tabs with |  
 
-## Use Github with a Raspberry Pi
-1. 
+## Github Cheatsheet
+[Github Cheatsheet](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet#code)  
 
 # How to create a bootable USB-device with the Windows tools
 1. start ```diskpart.exe``` via command line, you may want to exit GoogleDrive first!
