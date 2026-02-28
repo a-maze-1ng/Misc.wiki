@@ -1,4 +1,7 @@
 # Turn printer on/off with a ESP32 + Relay  
+## Tasmota Firmware Download  
+https://ota.tasmota.com/tasmota/
+
 ## Flash Tasmota to ESP32 module with USB to serial adapter  
 1. install python  
 2. check if python is installed -> open cmd prompt as admin
