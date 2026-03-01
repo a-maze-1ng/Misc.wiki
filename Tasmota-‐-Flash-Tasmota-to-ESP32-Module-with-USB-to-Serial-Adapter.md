@@ -1,6 +1,10 @@
 # Turn printer on/off with a ESP32 + Relay  
 ## Tasmota Firmware Download  
-https://ota.tasmota.com/tasmota/
+for ESP8266  
+https://ota.tasmota.com/tasmota/  
+
+for ESP32  
+https://ota.tasmota.com/tasmota32/release/  
 
 ## Flash Tasmota to ESP32 module with USB to serial adapter  
 1. install python  
