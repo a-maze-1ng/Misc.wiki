@@ -23,7 +23,7 @@ https://ota.tasmota.com/tasmota32/release/
 14. ```python -m esptool --port COM3 write_flash 0x0 tasmota32.factory.bin```
 15. after flash is finished, disconnect ESP32 module. The normal tasmota GUI should appear.  
 
-## Calibrate Tasmota Nous N1T  
+## Calibrate Tasmota Nous A1T    
 1. ```savedata 1```  
 2. ```VoltageSet 235```  
 3. ```PowerSet 5.8```  
