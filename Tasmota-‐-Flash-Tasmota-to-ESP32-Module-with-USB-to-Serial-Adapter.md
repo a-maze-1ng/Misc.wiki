@@ -26,5 +26,6 @@ https://ota.tasmota.com/tasmota32/release/
 ## Calibrate Tasmota Nous N1T  
 1. ```savedata 1```  
 2. ```VoltageSet 235```  
-3. ```PowerSet 5,8```  
+3. ```PowerSet 5.8```  
+4. ```energytotal 0```  
 4. ```savedata 0```  
