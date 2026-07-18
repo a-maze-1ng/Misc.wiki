@@ -21,4 +21,10 @@ https://ota.tasmota.com/tasmota32/release/
 12. ```python -m esptool --port COM3 erase_flash```
 13. download tasmota.bin from tasmota website, add to the system32 directory. **tasmota32.factory.bin for the first time flash** should be used!
 14. ```python -m esptool --port COM3 write_flash 0x0 tasmota32.factory.bin```
-15. after flash is finished, disconnect ESP32 module. The normal tasmota GUI should appear.
+15. after flash is finished, disconnect ESP32 module. The normal tasmota GUI should appear.  
+
+## Calibrate Tasmota Nous N1T  
+1. ```savedata 1```  
+2. ```VoltageSet 235```  
+3. ```PowerSet 5,8```  
+4. ```savedata 0```  
