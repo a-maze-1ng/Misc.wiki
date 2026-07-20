@@ -1,3 +1,6 @@
+# MAX31865 with PT100 (2-Wire)  
+<img width="908" height="1024" alt="grafik" src="https://github.com/user-attachments/assets/a03304f0-202c-49e3-8f20-3cf76f2e31fa" />
+
 # ESPHome - Wemos D1 Mini  
 ```
 esphome:
